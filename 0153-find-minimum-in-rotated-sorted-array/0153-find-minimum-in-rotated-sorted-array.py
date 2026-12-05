@@ -11,9 +11,6 @@ class Solution:
             if nums[low] <= nums[mid]:
                 ans = min(ans, nums[low])
                 low = mid + 1
-            elif nums[low] <= nums[high]:
-                ans = min(ans, nums[low]);
-                break
             else:
                 ans = min(ans, nums[mid])
                 high = mid - 1
